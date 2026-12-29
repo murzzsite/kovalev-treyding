@@ -9,7 +9,7 @@ const steps = [
       },
       {
         "text": "Скачать памятку",
-        "url": "https://guide-generator.leestygpt.workers.dev/g/kovalev-dnevnik-praktiki.pdf"
+        "url": "./kovalev-dnevnik-praktiki.pdf"
       }
     ],
     "type": "welcome",
@@ -89,7 +89,7 @@ const steps = [
     "buttons": [
       {
         "text": "Скачать PDF",
-        "url": "https://guide-generator.leestygpt.workers.dev/g/kovalev-dnevnik-praktiki.pdf"
+        "url": "./kovalev-dnevnik-praktiki.pdf"
       },
       {
         "text": "Написать Дмитрию",
@@ -112,7 +112,7 @@ const steps = [
     "buttons": [
       {
         "text": "Скачать PDF",
-        "url": "https://guide-generator.leestygpt.workers.dev/g/kovalev-dnevnik-praktiki.pdf"
+        "url": "./kovalev-dnevnik-praktiki.pdf"
       },
       {
         "text": "Написать Дмитрию",
@@ -135,7 +135,7 @@ const steps = [
     "buttons": [
       {
         "text": "Скачать PDF",
-        "url": "https://guide-generator.leestygpt.workers.dev/g/kovalev-dnevnik-praktiki.pdf"
+        "url": "./kovalev-dnevnik-praktiki.pdf"
       },
       {
         "text": "Написать Дмитрию",
@@ -195,3 +195,9 @@ document.querySelector('#back').addEventListener('click', () => {
     document.querySelector('#begin').focus();
   }
 });
+
+function startFromLink() {
+  if (location.hash === '#dialog') begin();
+}
+window.addEventListener('hashchange', startFromLink);
+startFromLink();
